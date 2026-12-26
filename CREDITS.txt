@@ -269,6 +269,7 @@ Recordings: [Freesound](https://freesound.org) through the FSD50K dataset (Fonse
 
 All by Kevin MacLeod ([incompetech.com](https://incompetech.com)), licensed under [Creative Commons: By Attribution 4.0](https://creativecommons.org/licenses/by/4.0/). Shortened, and played quietly through the loudspeakers of the shops.
 
+- "Reminiscing", "Almost Bliss", "Dreamy Flashback", "Evening Fall (Piano)" – the music of the walk; "Touching Moments Two", "Healing" – music player
 - "A Very Brady Special" – r_clinic
 - "Airport Lounge" – r_glasses
 - "Almost Bliss" – r_flo2
