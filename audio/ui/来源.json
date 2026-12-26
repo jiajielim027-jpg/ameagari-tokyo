@@ -53,25 +53,19 @@
   "tab": {
     "sources": [
       {
+        "file": "rpg-audio/Audio/bookFlip2.ogg",
+        "author": "Kenney (Kenney Vleugels)",
+        "url": "https://kenney.nl/assets/rpg-audio",
+        "license": "CC0 1.0 Universal (Public Domain)"
+      },
+      {
         "file": "casino-audio/Audio/card-slide-1.ogg",
         "author": "Kenney (Kenney Vleugels)",
         "url": "https://kenney.nl/assets/casino-audio",
         "license": "CC0 1.0 Universal (Public Domain)"
-      },
-      {
-        "file": "interface-sounds/Audio/tick_002.ogg",
-        "author": "Kenney (Kenney Vleugels)",
-        "url": "https://kenney.nl/assets/interface-sounds",
-        "license": "CC0 1.0 Universal (Public Domain)"
-      },
-      {
-        "file": "interface-sounds/Audio/glass_006.ogg",
-        "author": "Kenney (Kenney Vleugels)",
-        "url": "https://kenney.nl/assets/interface-sounds",
-        "license": "CC0 1.0 Universal (Public Domain)"
       }
     ],
-    "recipe": "纸片轻滑配 12 ms 后的轻点与 D6 清晰玻璃点音，像翻开一页标签"
+    "recipe": "纯纸页轻翻（bookFlip2 扫频 + card-slide-1），无玻璃音高，约 175 ms"
   },
   "open": {
     "sources": [
@@ -265,26 +259,9 @@
         "license": "CC0 1.0 Universal (Public Domain)"
       },
       {
-        "file": "interface-sounds/Audio/glass_006.ogg",
+        "file": "rpg-audio/Audio/cloth2.ogg",
         "author": "Kenney (Kenney Vleugels)",
-        "url": "https://kenney.nl/assets/interface-sounds",
-        "license": "CC0 1.0 Universal (Public Domain)"
-      },
-      {
-        "file": "interface-sounds/Audio/drop_004.ogg",
-        "author": "Kenney (Kenney Vleugels)",
-        "url": "https://kenney.nl/assets/interface-sounds",
-        "license": "CC0 1.0 Universal (Public Domain)"
-      }
-    ],
-    "recipe": "轻木+玻璃+水滴叠成 A5→D6 上行双音（0.50 秒），明亮清脆，决定出发感"
-  },
-  "guide": {
-    "sources": [
-      {
-        "file": "impact-sounds/Audio/impactWood_light_000.ogg",
-        "author": "Kenney (Kenney Vleugels)",
-        "url": "https://kenney.nl/assets/impact-sounds",
+        "url": "https://kenney.nl/assets/rpg-audio",
         "license": "CC0 1.0 Universal (Public Domain)"
       },
       {
@@ -294,7 +271,24 @@
         "license": "CC0 1.0 Universal (Public Domain)"
       }
     ],
-    "recipe": "轻木敲击与拨音调至 D5→F#5 两下柔和木琴音，低通 4.6 kHz 温润带路感"
+    "recipe": "轻木步起+微弱气声推前+短促 D5→A5 温润拨音（无钟铃尾音），与 arrive 明显区分"
+  },
+  "guide": {
+    "sources": [
+      {
+        "file": "impact-sounds/Audio/impactWood_light_001.ogg",
+        "author": "Kenney (Kenney Vleugels)",
+        "url": "https://kenney.nl/assets/impact-sounds",
+        "license": "CC0 1.0 Universal (Public Domain)"
+      },
+      {
+        "file": "interface-sounds/Audio/drop_003.ogg",
+        "author": "Kenney (Kenney Vleugels)",
+        "url": "https://kenney.nl/assets/interface-sounds",
+        "license": "CC0 1.0 Universal (Public Domain)"
+      }
+    ],
+    "recipe": "轻木与水滴叠成 E5→F#5 两声轻柔指路点音，与出发/到达清晰区分"
   },
   "arrive": {
     "sources": [
@@ -305,19 +299,19 @@
         "license": "CC0 1.0 Universal (Public Domain)"
       },
       {
-        "file": "interface-sounds/Audio/pluck_002.ogg",
+        "file": "interface-sounds/Audio/glass_001.ogg",
         "author": "Kenney (Kenney Vleugels)",
         "url": "https://kenney.nl/assets/interface-sounds",
         "license": "CC0 1.0 Universal (Public Domain)"
       },
       {
-        "file": "interface-sounds/Audio/glass_001.ogg",
+        "file": "interface-sounds/Audio/glass_006.ogg",
         "author": "Kenney (Kenney Vleugels)",
         "url": "https://kenney.nl/assets/interface-sounds",
         "license": "CC0 1.0 Universal (Public Domain)"
       }
     ],
-    "recipe": "木琴+玻璃铃组成 D5→F#5→A5 三音上行琶音（尾音轻融 D6），0.9 秒愉悦到达感"
+    "recipe": "D5→F#5→A5→D6 清亮四音玻璃钟铃琶音，带饱满余韵，为全套最强的到达钟声"
   },
   "on": {
     "sources": [
@@ -500,5 +494,34 @@
       }
     ],
     "recipe": "先 E5 指尖轻碰玻璃，随后布料下行扫频滑回衣袋，与 phone_up 成对"
+  },
+  "stamp": {
+    "sources": [
+      {
+        "file": "impact-sounds/Audio/impactWood_medium_000.ogg",
+        "author": "Kenney (Kenney Vleugels)",
+        "url": "https://kenney.nl/assets/impact-sounds",
+        "license": "CC0 1.0 Universal (Public Domain)"
+      },
+      {
+        "file": "impact-sounds/Audio/impactWood_light_001.ogg",
+        "author": "Kenney (Kenney Vleugels)",
+        "url": "https://kenney.nl/assets/impact-sounds",
+        "license": "CC0 1.0 Universal (Public Domain)"
+      },
+      {
+        "file": "rpg-audio/Audio/bookPlace1.ogg",
+        "author": "Kenney (Kenney Vleugels)",
+        "url": "https://kenney.nl/assets/rpg-audio",
+        "license": "CC0 1.0 Universal (Public Domain)"
+      },
+      {
+        "file": "casino-audio/Audio/card-slide-2.ogg",
+        "author": "Kenney (Kenney Vleugels)",
+        "url": "https://kenney.nl/assets/casino-audio",
+        "license": "CC0 1.0 Universal (Public Domain)"
+      }
+    ],
+    "recipe": "干脆木印落纸敲击（impactWood_medium/light 紧衰减，极干混响）接纸面轻擦尾音（bookPlace1 + card-slide-2），140 ms"
   }
 }
