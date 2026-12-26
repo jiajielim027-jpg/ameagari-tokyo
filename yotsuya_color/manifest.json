@@ -1,0 +1,127 @@
+{
+  "sourceBlend": "四谷站_上色.blend",
+  "blenderVersion": "5.3.1",
+  "dracoLevel": 6,
+  "collections": [
+    {
+      "name": "01_Ground",
+      "file": "01_Ground.glb",
+      "objects": 42,
+      "rawTris": 420,
+      "decimated": false,
+      "sizeKB": 19.1
+    },
+    {
+      "name": "03_Road_Traffic",
+      "file": "03_Road_Traffic.glb",
+      "objects": 24,
+      "rawTris": 23282,
+      "decimated": false,
+      "sizeKB": 359.1
+    },
+    {
+      "name": "04_Sidewalk_Corridor",
+      "file": "04_Sidewalk_Corridor.glb",
+      "objects": 62,
+      "rawTris": 1849212,
+      "decimated": false,
+      "sizeKB": 13493.6
+    },
+    {
+      "name": "05_Shops",
+      "file": "05_Shops.glb",
+      "objects": 120,
+      "rawTris": 448466,
+      "decimated": false,
+      "sizeKB": 4107.8
+    },
+    {
+      "name": "06_Corner",
+      "file": "06_Corner.glb",
+      "objects": 53,
+      "rawTris": 339312,
+      "decimated": false,
+      "sizeKB": 2850.8
+    },
+    {
+      "name": "07_Rear",
+      "file": "07_Rear.glb",
+      "objects": 32,
+      "rawTris": 159884,
+      "decimated": false,
+      "sizeKB": 911.2
+    },
+    {
+      "name": "08_Poles",
+      "file": "08_Poles.glb",
+      "objects": 13,
+      "rawTris": 194008,
+      "decimated": false,
+      "sizeKB": 920.6
+    },
+    {
+      "name": "09_Cars",
+      "file": "09_Cars.glb",
+      "objects": 85,
+      "rawTris": 173144,
+      "decimated": false,
+      "sizeKB": 1636.9
+    },
+    {
+      "name": "10_Tree_Markers",
+      "file": "10_Tree_Markers.glb",
+      "objects": 6,
+      "rawTris": 0,
+      "decimated": false,
+      "sizeKB": 1.5
+    },
+    {
+      "name": "B1_Viaduct_Structure",
+      "file": "B1_Viaduct_Structure.glb",
+      "objects": 76,
+      "rawTris": 750816,
+      "decimated": false,
+      "sizeKB": 1390.5
+    },
+    {
+      "name": "B2_Tracks_Catenary",
+      "file": "B2_Tracks_Catenary.glb",
+      "objects": 465,
+      "rawTris": 161288,
+      "decimated": false,
+      "sizeKB": 135.4
+    },
+    {
+      "name": "B3_Platform_Canopy_Stairs",
+      "file": "B3_Platform_Canopy_Stairs.glb",
+      "objects": 116,
+      "rawTris": 197138,
+      "decimated": false,
+      "sizeKB": 245.9
+    },
+    {
+      "name": "B4_Platform_Equipment",
+      "file": "B4_Platform_Equipment.glb",
+      "objects": 95,
+      "rawTris": 144580,
+      "decimated": false,
+      "sizeKB": 296.8
+    },
+    {
+      "name": "B5_E233_Train",
+      "file": "B5_E233_Train.glb",
+      "objects": 124,
+      "rawTris": 286512,
+      "decimated": false,
+      "sizeKB": 398.9
+    },
+    {
+      "name": "B6_Ticket_Hall",
+      "file": "B6_Ticket_Hall.glb",
+      "objects": 17,
+      "rawTris": 30860,
+      "decimated": false,
+      "sizeKB": 144.5
+    }
+  ]
+}

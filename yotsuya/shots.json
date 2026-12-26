@@ -1,0 +1,602 @@
+[
+  {
+    "id": "01_train_nose",
+    "name_ja": "先頭車",
+    "name_zh": "站台车头特写",
+    "lens_mm": 45.0,
+    "fov": 25.36,
+    "duration": 10.0,
+    "start": {
+      "pos": [
+        48.2,
+        9.15,
+        -18.1
+      ],
+      "target": [
+        38.8,
+        8.85,
+        -15.9
+      ]
+    },
+    "end": {
+      "pos": [
+        45.2,
+        9.05,
+        -17.8
+      ],
+      "target": [
+        39.2,
+        8.92,
+        -15.9
+      ]
+    },
+    "time": "dusk"
+  },
+  {
+    "id": "02_platform_wide",
+    "name_ja": "ホーム全景",
+    "name_zh": "站台全景",
+    "lens_mm": 28.0,
+    "fov": 39.76,
+    "duration": 10.0,
+    "start": {
+      "pos": [
+        16.2,
+        9.3,
+        -19.55
+      ],
+      "target": [
+        -16.0,
+        9.05,
+        -20.4
+      ]
+    },
+    "end": {
+      "pos": [
+        11.8,
+        9.25,
+        -19.55
+      ],
+      "target": [
+        -20.0,
+        9.05,
+        -20.6
+      ]
+    },
+    "time": "dusk"
+  },
+  {
+    "id": "03_train_approach",
+    "name_ja": "列車進入",
+    "name_zh": "列车进站",
+    "lens_mm": 35.0,
+    "fov": 32.27,
+    "duration": 9.0,
+    "start": {
+      "pos": [
+        50.2,
+        7.05,
+        -5.6
+      ],
+      "target": [
+        28.5,
+        9.0,
+        -15.9
+      ]
+    },
+    "end": {
+      "pos": [
+        46.0,
+        7.4,
+        -6.2
+      ],
+      "target": [
+        26.8,
+        9.0,
+        -15.9
+      ]
+    },
+    "time": "dusk"
+  },
+  {
+    "id": "04_viaduct_overview",
+    "name_ja": "高架俯瞰",
+    "name_zh": "高架俯瞰",
+    "lens_mm": 32.0,
+    "fov": 35.12,
+    "duration": 12.0,
+    "start": {
+      "pos": [
+        25.5,
+        22.0,
+        21.5
+      ],
+      "target": [
+        -2.5,
+        5.5,
+        -9.5
+      ]
+    },
+    "end": {
+      "pos": [
+        16.0,
+        20.8,
+        23.0
+      ],
+      "target": [
+        -4.0,
+        5.8,
+        -10.8
+      ]
+    },
+    "time": "dusk"
+  },
+  {
+    "id": "05_viaduct_sunset",
+    "name_ja": "夕陽の高架",
+    "name_zh": "高架侧面夕阳",
+    "lens_mm": 38.0,
+    "fov": 29.84,
+    "duration": 11.0,
+    "start": {
+      "pos": [
+        0.2,
+        2.45,
+        26.8
+      ],
+      "target": [
+        -0.3,
+        7.65,
+        -16.0
+      ]
+    },
+    "end": {
+      "pos": [
+        0.1,
+        2.55,
+        21.8
+      ],
+      "target": [
+        -0.3,
+        8.05,
+        -16.0
+      ]
+    },
+    "time": "dusk"
+  },
+  {
+    "id": "06_crosswalk",
+    "name_ja": "交差点",
+    "name_zh": "路口斑马线",
+    "lens_mm": 30.0,
+    "fov": 37.3,
+    "duration": 10.0,
+    "start": {
+      "pos": [
+        7.2,
+        6.4,
+        9.8
+      ],
+      "target": [
+        -3.2,
+        1.2,
+        -1.5
+      ]
+    },
+    "end": {
+      "pos": [
+        5.2,
+        5.95,
+        10.8
+      ],
+      "target": [
+        -4.8,
+        1.3,
+        -2.0
+      ]
+    },
+    "time": "dusk"
+  },
+  {
+    "id": "07_mart_front",
+    "name_ja": "コンビニ前",
+    "name_zh": "便利店门口",
+    "lens_mm": 30.0,
+    "fov": 37.3,
+    "duration": 9.0,
+    "start": {
+      "pos": [
+        -38.4,
+        2.0,
+        7.2
+      ],
+      "target": [
+        -46.6,
+        2.85,
+        12.8
+      ]
+    },
+    "end": {
+      "pos": [
+        -40.4,
+        1.95,
+        7.6
+      ],
+      "target": [
+        -47.0,
+        2.75,
+        12.9
+      ]
+    },
+    "time": "dusk"
+  },
+  {
+    "id": "08_rear_alley",
+    "name_ja": "裏通り",
+    "name_zh": "后街店铺",
+    "lens_mm": 42.0,
+    "fov": 27.11,
+    "duration": 10.0,
+    "start": {
+      "pos": [
+        41.5,
+        2.05,
+        25.4
+      ],
+      "target": [
+        12.0,
+        3.55,
+        21.8
+      ]
+    },
+    "end": {
+      "pos": [
+        35.0,
+        2.05,
+        25.3
+      ],
+      "target": [
+        6.0,
+        3.65,
+        21.8
+      ]
+    },
+    "time": "dusk"
+  },
+  {
+    "id": "09_ticket_hall",
+    "name_ja": "高架下改札",
+    "name_zh": "桥下检票厅",
+    "lens_mm": 26.0,
+    "fov": 42.55,
+    "duration": 10.0,
+    "start": {
+      "pos": [
+        -11.3,
+        1.75,
+        -13.7
+      ],
+      "target": [
+        -11.8,
+        1.85,
+        -21.0
+      ]
+    },
+    "end": {
+      "pos": [
+        -11.5,
+        1.7,
+        -15.6
+      ],
+      "target": [
+        -11.8,
+        1.9,
+        -22.0
+      ]
+    },
+    "time": "day"
+  },
+  {
+    "id": "10_poles_sky",
+    "name_ja": "電柱と空",
+    "name_zh": "电线杆加天空仰拍",
+    "lens_mm": 26.0,
+    "fov": 42.55,
+    "duration": 9.0,
+    "start": {
+      "pos": [
+        -5.5,
+        1.55,
+        8.5
+      ],
+      "target": [
+        -25.0,
+        11.4,
+        6.0
+      ]
+    },
+    "end": {
+      "pos": [
+        -8.0,
+        1.65,
+        8.3
+      ],
+      "target": [
+        -28.5,
+        12.4,
+        5.8
+      ]
+    },
+    "time": "day"
+  },
+  {
+    "id": "11_sakura_canopy",
+    "name_ja": "桜の見上げ",
+    "name_zh": "樱花树冠仰拍",
+    "lens_mm": 24.0,
+    "fov": 45.75,
+    "duration": 9.0,
+    "start": {
+      "pos": [
+        -16.0,
+        1.25,
+        4.9
+      ],
+      "target": [
+        -22.4,
+        6.2,
+        7.0
+      ]
+    },
+    "end": {
+      "pos": [
+        -17.4,
+        1.35,
+        5.1
+      ],
+      "target": [
+        -23.4,
+        6.8,
+        7.2
+      ]
+    },
+    "time": "spring_noon"
+  },
+  {
+    "id": "12_sakura_street",
+    "name_ja": "桜通り",
+    "name_zh": "樱花街道加湿路面",
+    "lens_mm": 34.0,
+    "fov": 33.17,
+    "duration": 11.0,
+    "start": {
+      "pos": [
+        -37.0,
+        1.3,
+        3.9
+      ],
+      "target": [
+        4.0,
+        2.85,
+        1.2
+      ]
+    },
+    "end": {
+      "pos": [
+        -31.2,
+        1.35,
+        3.9
+      ],
+      "target": [
+        8.0,
+        2.95,
+        1.0
+      ]
+    },
+    "time": "spring_noon"
+  },
+  {
+    "id": "13_wide_sakura_grand",
+    "name_ja": "桜並木大展望",
+    "name_zh": "樱花大道车站大俯瞰",
+    "category": "wide",
+    "lens_mm": 25.0,
+    "fov": 44.1,
+    "duration": 12.0,
+    "start": {
+      "pos": [
+        38.0,
+        29.5,
+        29.0
+      ],
+      "target": [
+        -4.0,
+        4.0,
+        -6.0
+      ]
+    },
+    "end": {
+      "pos": [
+        29.0,
+        28.0,
+        31.0
+      ],
+      "target": [
+        -6.0,
+        4.4,
+        -7.0
+      ]
+    },
+    "time": "spring_noon"
+  },
+  {
+    "id": "14_wide_viaduct_to_town",
+    "name_ja": "高架より街望む",
+    "name_zh": "高架望向樱花街区",
+    "category": "wide",
+    "lens_mm": 28.0,
+    "fov": 39.76,
+    "duration": 11.0,
+    "start": {
+      "pos": [
+        -27.0,
+        15.6,
+        -12.6
+      ],
+      "target": [
+        19.0,
+        3.2,
+        9.5
+      ]
+    },
+    "end": {
+      "pos": [
+        -19.0,
+        15.2,
+        -12.6
+      ],
+      "target": [
+        23.0,
+        3.4,
+        9.0
+      ]
+    },
+    "time": "spring_noon"
+  },
+  {
+    "id": "15_wide_telephoto_avenue",
+    "name_ja": "桜通りの奥行き",
+    "name_zh": "长焦压缩樱花大道纵深",
+    "category": "wide",
+    "lens_mm": 68.0,
+    "fov": 16.94,
+    "duration": 11.0,
+    "start": {
+      "pos": [
+        -52.0,
+        3.8,
+        1.6
+      ],
+      "target": [
+        24.0,
+        3.3,
+        -0.2
+      ]
+    },
+    "end": {
+      "pos": [
+        -46.5,
+        4.0,
+        1.3
+      ],
+      "target": [
+        26.0,
+        3.4,
+        -0.4
+      ]
+    },
+    "time": "spring_noon"
+  },
+  {
+    "id": "16_wide_intersection_station",
+    "name_ja": "駅前大交差点",
+    "name_zh": "路口斜眺四谷全站",
+    "category": "wide",
+    "lens_mm": 26.0,
+    "fov": 42.55,
+    "duration": 11.0,
+    "start": {
+      "pos": [
+        -6.5,
+        11.2,
+        26.5
+      ],
+      "target": [
+        4.5,
+        5.5,
+        -11.5
+      ]
+    },
+    "end": {
+      "pos": [
+        -1.5,
+        10.8,
+        27.5
+      ],
+      "target": [
+        6.5,
+        5.8,
+        -12.0
+      ]
+    },
+    "time": "dusk"
+  },
+  {
+    "id": "17_wide_rooftop_sakura",
+    "name_ja": "屋上より高架",
+    "name_zh": "屋顶俯瞰樱花与电车",
+    "category": "wide",
+    "lens_mm": 28.0,
+    "fov": 39.76,
+    "duration": 12.0,
+    "start": {
+      "pos": [
+        -21.0,
+        15.6,
+        12.2
+      ],
+      "target": [
+        10.0,
+        5.4,
+        -11.5
+      ]
+    },
+    "end": {
+      "pos": [
+        -14.0,
+        15.2,
+        12.4
+      ],
+      "target": [
+        12.0,
+        5.6,
+        -12.0
+      ]
+    },
+    "time": "spring_noon"
+  },
+  {
+    "id": "18_wide_east_panorama",
+    "name_ja": "東街の桜風景",
+    "name_zh": "东街回望全站全景",
+    "category": "wide",
+    "lens_mm": 28.0,
+    "fov": 39.76,
+    "duration": 11.0,
+    "start": {
+      "pos": [
+        52.0,
+        12.6,
+        10.2
+      ],
+      "target": [
+        -10.0,
+        5.2,
+        -7.5
+      ]
+    },
+    "end": {
+      "pos": [
+        44.5,
+        12.2,
+        11.2
+      ],
+      "target": [
+        -12.0,
+        5.5,
+        -8.2
+      ]
+    },
+    "time": "dusk"
+  }
+]

@@ -1,0 +1,504 @@
+{
+  "hover": {
+    "sources": [
+      {
+        "file": "ui-audio/Audio/rollover2.ogg",
+        "author": "Kenney (Kenney Vleugels)",
+        "url": "https://kenney.nl/assets/ui-audio",
+        "license": "CC0 1.0 Universal (Public Domain)"
+      },
+      {
+        "file": "impact-sounds/Audio/impactWood_light_001.ogg",
+        "author": "Kenney (Kenney Vleugels)",
+        "url": "https://kenney.nl/assets/impact-sounds",
+        "license": "CC0 1.0 Universal (Public Domain)"
+      }
+    ],
+    "recipe": "叠合轻木点与微弱滚轮触碰，调高至 D5 泛音区，低通 3.2 kHz、指数衰减至 ~46 ms，极轻不吵"
+  },
+  "press": {
+    "sources": [
+      {
+        "file": "impact-sounds/Audio/impactWood_light_000.ogg",
+        "author": "Kenney (Kenney Vleugels)",
+        "url": "https://kenney.nl/assets/impact-sounds",
+        "license": "CC0 1.0 Universal (Public Domain)"
+      },
+      {
+        "file": "impact-sounds/Audio/impactGlass_light_000.ogg",
+        "author": "Kenney (Kenney Vleugels)",
+        "url": "https://kenney.nl/assets/impact-sounds",
+        "license": "CC0 1.0 Universal (Public Domain)"
+      }
+    ],
+    "recipe": "轻木敲击移调至 D4 作底，叠加移调至 A5 的清透轻玻璃声与短房间混响，温润利落"
+  },
+  "back": {
+    "sources": [
+      {
+        "file": "impact-sounds/Audio/impactWood_light_001.ogg",
+        "author": "Kenney (Kenney Vleugels)",
+        "url": "https://kenney.nl/assets/impact-sounds",
+        "license": "CC0 1.0 Universal (Public Domain)"
+      },
+      {
+        "file": "impact-sounds/Audio/impactGlass_light_001.ogg",
+        "author": "Kenney (Kenney Vleugels)",
+        "url": "https://kenney.nl/assets/impact-sounds",
+        "license": "CC0 1.0 Universal (Public Domain)"
+      }
+    ],
+    "recipe": "比 press 更低的轻木敲击与移调至 D5 的柔玻璃尾音，低通 4.4 kHz，收束感自然"
+  },
+  "tab": {
+    "sources": [
+      {
+        "file": "casino-audio/Audio/card-slide-1.ogg",
+        "author": "Kenney (Kenney Vleugels)",
+        "url": "https://kenney.nl/assets/casino-audio",
+        "license": "CC0 1.0 Universal (Public Domain)"
+      },
+      {
+        "file": "interface-sounds/Audio/tick_002.ogg",
+        "author": "Kenney (Kenney Vleugels)",
+        "url": "https://kenney.nl/assets/interface-sounds",
+        "license": "CC0 1.0 Universal (Public Domain)"
+      },
+      {
+        "file": "interface-sounds/Audio/glass_006.ogg",
+        "author": "Kenney (Kenney Vleugels)",
+        "url": "https://kenney.nl/assets/interface-sounds",
+        "license": "CC0 1.0 Universal (Public Domain)"
+      }
+    ],
+    "recipe": "纸片轻滑配 12 ms 后的轻点与 D6 清晰玻璃点音，像翻开一页标签"
+  },
+  "open": {
+    "sources": [
+      {
+        "file": "rpg-audio/Audio/cloth1.ogg",
+        "author": "Kenney (Kenney Vleugels)",
+        "url": "https://kenney.nl/assets/rpg-audio",
+        "license": "CC0 1.0 Universal (Public Domain)"
+      },
+      {
+        "file": "rpg-audio/Audio/cloth2.ogg",
+        "author": "Kenney (Kenney Vleugels)",
+        "url": "https://kenney.nl/assets/rpg-audio",
+        "license": "CC0 1.0 Universal (Public Domain)"
+      },
+      {
+        "file": "interface-sounds/Audio/glass_006.ogg",
+        "author": "Kenney (Kenney Vleugels)",
+        "url": "https://kenney.nl/assets/interface-sounds",
+        "license": "CC0 1.0 Universal (Public Domain)"
+      }
+    ],
+    "recipe": "丝滑布料气声做 600→3600 Hz 上行扫频（0.3 秒），叠加 D5/A5 轻玻璃气韵，响应利落且响度柔和"
+  },
+  "close": {
+    "sources": [
+      {
+        "file": "rpg-audio/Audio/cloth2.ogg",
+        "author": "Kenney (Kenney Vleugels)",
+        "url": "https://kenney.nl/assets/rpg-audio",
+        "license": "CC0 1.0 Universal (Public Domain)"
+      },
+      {
+        "file": "rpg-audio/Audio/cloth4.ogg",
+        "author": "Kenney (Kenney Vleugels)",
+        "url": "https://kenney.nl/assets/rpg-audio",
+        "license": "CC0 1.0 Universal (Public Domain)"
+      },
+      {
+        "file": "interface-sounds/Audio/glass_006.ogg",
+        "author": "Kenney (Kenney Vleugels)",
+        "url": "https://kenney.nl/assets/interface-sounds",
+        "license": "CC0 1.0 Universal (Public Domain)"
+      }
+    ],
+    "recipe": "布料气声做 3400→520 Hz 下行扫频，配 F#5→D5 轻柔收尾，与 open 完美成对"
+  },
+  "map_open": {
+    "sources": [
+      {
+        "file": "rpg-audio/Audio/bookOpen.ogg",
+        "author": "Kenney (Kenney Vleugels)",
+        "url": "https://kenney.nl/assets/rpg-audio",
+        "license": "CC0 1.0 Universal (Public Domain)"
+      },
+      {
+        "file": "casino-audio/Audio/card-fan-1.ogg",
+        "author": "Kenney (Kenney Vleugels)",
+        "url": "https://kenney.nl/assets/casino-audio",
+        "license": "CC0 1.0 Universal (Public Domain)"
+      },
+      {
+        "file": "impact-sounds/Audio/impactGlass_light_000.ogg",
+        "author": "Kenney (Kenney Vleugels)",
+        "url": "https://kenney.nl/assets/impact-sounds",
+        "license": "CC0 1.0 Universal (Public Domain)"
+      }
+    ],
+    "recipe": "翻书与纸扇叠成纸地图展开声，尾段点亮 F#6/D6 玻璃清音"
+  },
+  "map_close": {
+    "sources": [
+      {
+        "file": "rpg-audio/Audio/bookClose.ogg",
+        "author": "Kenney (Kenney Vleugels)",
+        "url": "https://kenney.nl/assets/rpg-audio",
+        "license": "CC0 1.0 Universal (Public Domain)"
+      },
+      {
+        "file": "casino-audio/Audio/card-place-1.ogg",
+        "author": "Kenney (Kenney Vleugels)",
+        "url": "https://kenney.nl/assets/casino-audio",
+        "license": "CC0 1.0 Universal (Public Domain)"
+      },
+      {
+        "file": "impact-sounds/Audio/impactGlass_light_002.ogg",
+        "author": "Kenney (Kenney Vleugels)",
+        "url": "https://kenney.nl/assets/impact-sounds",
+        "license": "CC0 1.0 Universal (Public Domain)"
+      }
+    ],
+    "recipe": "纸面收拢叠合书本轻合与 D6 柔和玻璃点，柔压瞬态使响度与 map_open 均衡配对"
+  },
+  "zoom_in": {
+    "sources": [
+      {
+        "file": "interface-sounds/Audio/tick_002.ogg",
+        "author": "Kenney (Kenney Vleugels)",
+        "url": "https://kenney.nl/assets/interface-sounds",
+        "license": "CC0 1.0 Universal (Public Domain)"
+      },
+      {
+        "file": "ui-audio/Audio/switch10.ogg",
+        "author": "Kenney (Kenney Vleugels)",
+        "url": "https://kenney.nl/assets/ui-audio",
+        "license": "CC0 1.0 Universal (Public Domain)"
+      }
+    ],
+    "recipe": "双齿轻拨结构（<=72 ms），移调至 A5 偏亮，模拟相机镜头/小齿轮放大一格"
+  },
+  "zoom_out": {
+    "sources": [
+      {
+        "file": "interface-sounds/Audio/tick_002.ogg",
+        "author": "Kenney (Kenney Vleugels)",
+        "url": "https://kenney.nl/assets/interface-sounds",
+        "license": "CC0 1.0 Universal (Public Domain)"
+      },
+      {
+        "file": "ui-audio/Audio/switch10.ogg",
+        "author": "Kenney (Kenney Vleugels)",
+        "url": "https://kenney.nl/assets/ui-audio",
+        "license": "CC0 1.0 Universal (Public Domain)"
+      }
+    ],
+    "recipe": "与 zoom_in 同源双齿结构（<=76 ms），移调至 E5 偏低，缩小一格"
+  },
+  "fly": {
+    "sources": [
+      {
+        "file": "rpg-audio/Audio/cloth3.ogg",
+        "author": "Kenney (Kenney Vleugels)",
+        "url": "https://kenney.nl/assets/rpg-audio",
+        "license": "CC0 1.0 Universal (Public Domain)"
+      },
+      {
+        "file": "rpg-audio/Audio/cloth1.ogg",
+        "author": "Kenney (Kenney Vleugels)",
+        "url": "https://kenney.nl/assets/rpg-audio",
+        "license": "CC0 1.0 Universal (Public Domain)"
+      },
+      {
+        "file": "interface-sounds/Audio/glass_001.ogg",
+        "author": "Kenney (Kenney Vleugels)",
+        "url": "https://kenney.nl/assets/interface-sounds",
+        "license": "CC0 1.0 Universal (Public Domain)"
+      }
+    ],
+    "recipe": "用布料频谱重构无颗粒感的 0.9 秒穿云柔风（280→2300→340 Hz 拱形扫频），轻融 D5/A5 玻璃气韵"
+  },
+  "pin": {
+    "sources": [
+      {
+        "file": "interface-sounds/Audio/drop_003.ogg",
+        "author": "Kenney (Kenney Vleugels)",
+        "url": "https://kenney.nl/assets/interface-sounds",
+        "license": "CC0 1.0 Universal (Public Domain)"
+      },
+      {
+        "file": "interface-sounds/Audio/glass_001.ogg",
+        "author": "Kenney (Kenney Vleugels)",
+        "url": "https://kenney.nl/assets/interface-sounds",
+        "license": "CC0 1.0 Universal (Public Domain)"
+      }
+    ],
+    "recipe": "水滴声移调至 A5 叠加 E5→A5 水泡上扬曲线与清亮 D6 玻璃杯轻鸣，像雨滴落进玻璃杯"
+  },
+  "pin_off": {
+    "sources": [
+      {
+        "file": "interface-sounds/Audio/drop_002.ogg",
+        "author": "Kenney (Kenney Vleugels)",
+        "url": "https://kenney.nl/assets/interface-sounds",
+        "license": "CC0 1.0 Universal (Public Domain)"
+      },
+      {
+        "file": "impact-sounds/Audio/impactGlass_light_001.ogg",
+        "author": "Kenney (Kenney Vleugels)",
+        "url": "https://kenney.nl/assets/impact-sounds",
+        "license": "CC0 1.0 Universal (Public Domain)"
+      }
+    ],
+    "recipe": "水滴移调至 D5 配合 A5→D5 下行水珠共振，柔和收起地点卡"
+  },
+  "go": {
+    "sources": [
+      {
+        "file": "impact-sounds/Audio/impactWood_light_000.ogg",
+        "author": "Kenney (Kenney Vleugels)",
+        "url": "https://kenney.nl/assets/impact-sounds",
+        "license": "CC0 1.0 Universal (Public Domain)"
+      },
+      {
+        "file": "interface-sounds/Audio/glass_006.ogg",
+        "author": "Kenney (Kenney Vleugels)",
+        "url": "https://kenney.nl/assets/interface-sounds",
+        "license": "CC0 1.0 Universal (Public Domain)"
+      },
+      {
+        "file": "interface-sounds/Audio/drop_004.ogg",
+        "author": "Kenney (Kenney Vleugels)",
+        "url": "https://kenney.nl/assets/interface-sounds",
+        "license": "CC0 1.0 Universal (Public Domain)"
+      }
+    ],
+    "recipe": "轻木+玻璃+水滴叠成 A5→D6 上行双音（0.50 秒），明亮清脆，决定出发感"
+  },
+  "guide": {
+    "sources": [
+      {
+        "file": "impact-sounds/Audio/impactWood_light_000.ogg",
+        "author": "Kenney (Kenney Vleugels)",
+        "url": "https://kenney.nl/assets/impact-sounds",
+        "license": "CC0 1.0 Universal (Public Domain)"
+      },
+      {
+        "file": "interface-sounds/Audio/pluck_002.ogg",
+        "author": "Kenney (Kenney Vleugels)",
+        "url": "https://kenney.nl/assets/interface-sounds",
+        "license": "CC0 1.0 Universal (Public Domain)"
+      }
+    ],
+    "recipe": "轻木敲击与拨音调至 D5→F#5 两下柔和木琴音，低通 4.6 kHz 温润带路感"
+  },
+  "arrive": {
+    "sources": [
+      {
+        "file": "impact-sounds/Audio/impactWood_light_000.ogg",
+        "author": "Kenney (Kenney Vleugels)",
+        "url": "https://kenney.nl/assets/impact-sounds",
+        "license": "CC0 1.0 Universal (Public Domain)"
+      },
+      {
+        "file": "interface-sounds/Audio/pluck_002.ogg",
+        "author": "Kenney (Kenney Vleugels)",
+        "url": "https://kenney.nl/assets/interface-sounds",
+        "license": "CC0 1.0 Universal (Public Domain)"
+      },
+      {
+        "file": "interface-sounds/Audio/glass_001.ogg",
+        "author": "Kenney (Kenney Vleugels)",
+        "url": "https://kenney.nl/assets/interface-sounds",
+        "license": "CC0 1.0 Universal (Public Domain)"
+      }
+    ],
+    "recipe": "木琴+玻璃铃组成 D5→F#5→A5 三音上行琶音（尾音轻融 D6），0.9 秒愉悦到达感"
+  },
+  "on": {
+    "sources": [
+      {
+        "file": "interface-sounds/Audio/toggle_001.ogg",
+        "author": "Kenney (Kenney Vleugels)",
+        "url": "https://kenney.nl/assets/interface-sounds",
+        "license": "CC0 1.0 Universal (Public Domain)"
+      },
+      {
+        "file": "impact-sounds/Audio/impactWood_light_000.ogg",
+        "author": "Kenney (Kenney Vleugels)",
+        "url": "https://kenney.nl/assets/impact-sounds",
+        "license": "CC0 1.0 Universal (Public Domain)"
+      }
+    ],
+    "recipe": "拨动开关配 A4/A5 轻木收音，清脆上扬，表示开启"
+  },
+  "off": {
+    "sources": [
+      {
+        "file": "interface-sounds/Audio/toggle_001.ogg",
+        "author": "Kenney (Kenney Vleugels)",
+        "url": "https://kenney.nl/assets/interface-sounds",
+        "license": "CC0 1.0 Universal (Public Domain)"
+      },
+      {
+        "file": "impact-sounds/Audio/impactWood_light_001.ogg",
+        "author": "Kenney (Kenney Vleugels)",
+        "url": "https://kenney.nl/assets/impact-sounds",
+        "license": "CC0 1.0 Universal (Public Domain)"
+      }
+    ],
+    "recipe": "与 on 同源降调版（D4/D5），包络与响度精确配对，柔和关闭"
+  },
+  "slide": {
+    "sources": [
+      {
+        "file": "ui-audio/Audio/rollover4.ogg",
+        "author": "Kenney (Kenney Vleugels)",
+        "url": "https://kenney.nl/assets/ui-audio",
+        "license": "CC0 1.0 Universal (Public Domain)"
+      },
+      {
+        "file": "interface-sounds/Audio/tick_001.ogg",
+        "author": "Kenney (Kenney Vleugels)",
+        "url": "https://kenney.nl/assets/interface-sounds",
+        "license": "CC0 1.0 Universal (Public Domain)"
+      }
+    ],
+    "recipe": "极短（~42 ms）柔和刻度轻响，调至 F#5 区间、低通 3.4 kHz，连续拖动不刺耳"
+  },
+  "type": {
+    "sources": [
+      {
+        "file": "ui-audio/Audio/click2.ogg",
+        "author": "Kenney (Kenney Vleugels)",
+        "url": "https://kenney.nl/assets/ui-audio",
+        "license": "CC0 1.0 Universal (Public Domain)"
+      },
+      {
+        "file": "casino-audio/Audio/chip-lay-1.ogg",
+        "author": "Kenney (Kenney Vleugels)",
+        "url": "https://kenney.nl/assets/casino-audio",
+        "license": "CC0 1.0 Universal (Public Domain)"
+      }
+    ],
+    "recipe": "柔和按键叠合降调瓷片触底，模拟温润安静的打字轻键"
+  },
+  "notice": {
+    "sources": [
+      {
+        "file": "interface-sounds/Audio/glass_001.ogg",
+        "author": "Kenney (Kenney Vleugels)",
+        "url": "https://kenney.nl/assets/interface-sounds",
+        "license": "CC0 1.0 Universal (Public Domain)"
+      },
+      {
+        "file": "impact-sounds/Audio/impactGlass_light_000.ogg",
+        "author": "Kenney (Kenney Vleugels)",
+        "url": "https://kenney.nl/assets/impact-sounds",
+        "license": "CC0 1.0 Universal (Public Domain)"
+      }
+    ],
+    "recipe": "柔起音（6 ms）的 A5 单声玻璃轻铃（带微弱 D6 共振），轻软提示不打扰"
+  },
+  "message": {
+    "sources": [
+      {
+        "file": "interface-sounds/Audio/drop_003.ogg",
+        "author": "Kenney (Kenney Vleugels)",
+        "url": "https://kenney.nl/assets/interface-sounds",
+        "license": "CC0 1.0 Universal (Public Domain)"
+      },
+      {
+        "file": "interface-sounds/Audio/drop_004.ogg",
+        "author": "Kenney (Kenney Vleugels)",
+        "url": "https://kenney.nl/assets/interface-sounds",
+        "license": "CC0 1.0 Universal (Public Domain)"
+      }
+    ],
+    "recipe": "两滴真水滴先后落下（F#5→B5，间隔 112 ms），柔化起音使水珠更圆润清透"
+  },
+  "coin": {
+    "sources": [
+      {
+        "file": "rpg-audio/Audio/handleCoins2.ogg",
+        "author": "Kenney (Kenney Vleugels)",
+        "url": "https://kenney.nl/assets/rpg-audio",
+        "license": "CC0 1.0 Universal (Public Domain)"
+      },
+      {
+        "file": "rpg-audio/Audio/handleCoins.ogg",
+        "author": "Kenney (Kenney Vleugels)",
+        "url": "https://kenney.nl/assets/rpg-audio",
+        "license": "CC0 1.0 Universal (Public Domain)"
+      }
+    ],
+    "recipe": "真实硬币紧凑两声清脆碰响（~250 ms），轻融 D6/A6 泛音并柔压尖峰使音量饱满均衡，低通 6.8 kHz 不刺耳"
+  },
+  "wrong": {
+    "sources": [
+      {
+        "file": "impact-sounds/Audio/impactWood_medium_000.ogg",
+        "author": "Kenney (Kenney Vleugels)",
+        "url": "https://kenney.nl/assets/impact-sounds",
+        "license": "CC0 1.0 Universal (Public Domain)"
+      },
+      {
+        "file": "interface-sounds/Audio/bong_001.ogg",
+        "author": "Kenney (Kenney Vleugels)",
+        "url": "https://kenney.nl/assets/interface-sounds",
+        "license": "CC0 1.0 Universal (Public Domain)"
+      }
+    ],
+    "recipe": "中厚木块与低柔共鸣移调至 E4→D4 轻敲两下，低通 2.2 kHz，温和提醒不吓人"
+  },
+  "phone_up": {
+    "sources": [
+      {
+        "file": "rpg-audio/Audio/cloth1.ogg",
+        "author": "Kenney (Kenney Vleugels)",
+        "url": "https://kenney.nl/assets/rpg-audio",
+        "license": "CC0 1.0 Universal (Public Domain)"
+      },
+      {
+        "file": "rpg-audio/Audio/handleSmallLeather.ogg",
+        "author": "Kenney (Kenney Vleugels)",
+        "url": "https://kenney.nl/assets/rpg-audio",
+        "license": "CC0 1.0 Universal (Public Domain)"
+      },
+      {
+        "file": "impact-sounds/Audio/impactGlass_light_000.ogg",
+        "author": "Kenney (Kenney Vleugels)",
+        "url": "https://kenney.nl/assets/impact-sounds",
+        "license": "CC0 1.0 Universal (Public Domain)"
+      }
+    ],
+    "recipe": "衣袋布料利落上滑后接 A5 指尖轻碰玻璃屏，收紧头部零延迟，像从兜里拿出手机"
+  },
+  "phone_down": {
+    "sources": [
+      {
+        "file": "impact-sounds/Audio/impactGlass_light_001.ogg",
+        "author": "Kenney (Kenney Vleugels)",
+        "url": "https://kenney.nl/assets/impact-sounds",
+        "license": "CC0 1.0 Universal (Public Domain)"
+      },
+      {
+        "file": "rpg-audio/Audio/cloth4.ogg",
+        "author": "Kenney (Kenney Vleugels)",
+        "url": "https://kenney.nl/assets/rpg-audio",
+        "license": "CC0 1.0 Universal (Public Domain)"
+      },
+      {
+        "file": "rpg-audio/Audio/handleSmallLeather.ogg",
+        "author": "Kenney (Kenney Vleugels)",
+        "url": "https://kenney.nl/assets/rpg-audio",
+        "license": "CC0 1.0 Universal (Public Domain)"
+      }
+    ],
+    "recipe": "先 E5 指尖轻碰玻璃，随后布料下行扫频滑回衣袋，与 phone_up 成对"
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "sourceBlend": "四谷站_白模完成.blend",
+  "blenderVersion": "5.3.1",
+  "dracoLevel": 6,
+  "collections": [
+    {
+      "name": "01_Ground",
+      "file": "01_Ground.glb",
+      "objects": 42,
+      "rawTris": 420,
+      "decimated": false,
+      "sizeKB": 18.4
+    },
+    {
+      "name": "03_Road_Traffic",
+      "file": "03_Road_Traffic.glb",
+      "objects": 24,
+      "rawTris": 23282,
+      "decimated": false,
+      "sizeKB": 410.8
+    },
+    {
+      "name": "04_Sidewalk_Corridor",
+      "file": "04_Sidewalk_Corridor.glb",
+      "objects": 62,
+      "rawTris": 1849212,
+      "decimated": true,
+      "sizeKB": 6749.1
+    },
+    {
+      "name": "05_Shops",
+      "file": "05_Shops.glb",
+      "objects": 120,
+      "rawTris": 448466,
+      "decimated": false,
+      "sizeKB": 4185.9
+    },
+    {
+      "name": "06_Corner",
+      "file": "06_Corner.glb",
+      "objects": 53,
+      "rawTris": 339312,
+      "decimated": false,
+      "sizeKB": 2845.4
+    },
+    {
+      "name": "07_Rear",
+      "file": "07_Rear.glb",
+      "objects": 32,
+      "rawTris": 159884,
+      "decimated": false,
+      "sizeKB": 907.1
+    },
+    {
+      "name": "08_Poles",
+      "file": "08_Poles.glb",
+      "objects": 13,
+      "rawTris": 194008,
+      "decimated": false,
+      "sizeKB": 909.2
+    },
+    {
+      "name": "B1_Viaduct_Structure",
+      "file": "B1_Viaduct_Structure.glb",
+      "objects": 76,
+      "rawTris": 750816,
+      "decimated": false,
+      "sizeKB": 1380.6
+    },
+    {
+      "name": "B2_Tracks_Catenary",
+      "file": "B2_Tracks_Catenary.glb",
+      "objects": 465,
+      "rawTris": 161288,
+      "decimated": false,
+      "sizeKB": 127.8
+    },
+    {
+      "name": "B3_Platform_Canopy_Stairs",
+      "file": "B3_Platform_Canopy_Stairs.glb",
+      "objects": 116,
+      "rawTris": 197138,
+      "decimated": false,
+      "sizeKB": 237.8
+    },
+    {
+      "name": "B4_Platform_Equipment",
+      "file": "B4_Platform_Equipment.glb",
+      "objects": 95,
+      "rawTris": 144580,
+      "decimated": false,
+      "sizeKB": 220.7
+    },
+    {
+      "name": "B5_E233_Train",
+      "file": "B5_E233_Train.glb",
+      "objects": 124,
+      "rawTris": 283864,
+      "decimated": false,
+      "sizeKB": 321.0
+    },
+    {
+      "name": "B6_Ticket_Hall",
+      "file": "B6_Ticket_Hall.glb",
+      "objects": 17,
+      "rawTris": 30860,
+      "decimated": false,
+      "sizeKB": 138.7
+    }
+  ]
+}

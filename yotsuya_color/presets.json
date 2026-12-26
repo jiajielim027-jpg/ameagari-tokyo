@@ -1,0 +1,949 @@
+{
+  "source": "tokyo_station_pure3d_whitebox_v27_preview.html",
+  "coordinateSystem": {
+    "threejs": "Y-up right-handed (+X east, +Y up, +Z south)",
+    "blenderConversion": "(x, y, z)_three -> (x, -z, y)_blender"
+  },
+  "fov": 40,
+  "fovAxis": "vertical",
+  "defaultPreset": "elevated_hero",
+  "count": 36,
+  "presets": {
+    "elevated_hero": {
+      "target": [
+        0,
+        7.2,
+        -20
+      ],
+      "theta": 0.52,
+      "phi": 1.24,
+      "radius": 34,
+      "fov": 40,
+      "cameraPositionThree": [
+        15.978004,
+        18.243074,
+        7.906163
+      ],
+      "cameraPositionBlender": [
+        15.978004,
+        -7.906163,
+        18.243074
+      ],
+      "targetBlender": [
+        0,
+        20,
+        7.2
+      ]
+    },
+    "road_jp": {
+      "target": [
+        -6,
+        0.5,
+        1.5
+      ],
+      "theta": 0.42,
+      "phi": 0.92,
+      "radius": 24,
+      "fov": 40,
+      "cameraPositionThree": [
+        1.785957,
+        15.039684,
+        18.934921
+      ],
+      "cameraPositionBlender": [
+        1.785957,
+        -18.934921,
+        15.039684
+      ],
+      "targetBlender": [
+        -6,
+        -1.5,
+        0.5
+      ]
+    },
+    "avenue_hero": {
+      "target": [
+        0,
+        4.2,
+        0.5
+      ],
+      "theta": -1.3359,
+      "phi": 1.2998,
+      "radius": 29.881,
+      "fov": 40,
+      "cameraPositionThree": [
+        -27.999852,
+        12.198891,
+        7.200759
+      ],
+      "cameraPositionBlender": [
+        -27.999852,
+        -7.200759,
+        12.198891
+      ],
+      "targetBlender": [
+        0,
+        -0.5,
+        4.2
+      ]
+    },
+    "station_hero": {
+      "target": [
+        -2,
+        8.4,
+        -20
+      ],
+      "theta": -0.62,
+      "phi": 1.16,
+      "radius": 26.5,
+      "fov": 40,
+      "cameraPositionThree": [
+        -16.116413,
+        18.982498,
+        -0.226593
+      ],
+      "cameraPositionBlender": [
+        -16.116413,
+        0.226593,
+        18.982498
+      ],
+      "targetBlender": [
+        -2,
+        20,
+        8.4
+      ]
+    },
+    "train_closeup": {
+      "target": [
+        38,
+        8.6,
+        -15.92
+      ],
+      "theta": 0.8058,
+      "phi": 1.4499,
+      "radius": 13.266,
+      "fov": 40,
+      "cameraPositionThree": [
+        47.500399,
+        10.199738,
+        -6.799573
+      ],
+      "cameraPositionBlender": [
+        47.500399,
+        6.799573,
+        10.199738
+      ],
+      "targetBlender": [
+        38,
+        15.92,
+        8.6
+      ]
+    },
+    "road_hero": {
+      "target": [
+        0,
+        2,
+        -1
+      ],
+      "theta": 0.2264,
+      "phi": 1.1538,
+      "radius": 18.519,
+      "fov": 40,
+      "cameraPositionThree": [
+        3.800763,
+        9.500491,
+        15.500006
+      ],
+      "cameraPositionBlender": [
+        3.800763,
+        -15.500006,
+        9.500491
+      ],
+      "targetBlender": [
+        0,
+        1,
+        2
+      ]
+    },
+    "north_sidewalk": {
+      "target": [
+        -18.5,
+        2.4,
+        -9.2
+      ],
+      "theta": 0.45,
+      "phi": 1.26,
+      "radius": 17.5,
+      "fov": 40,
+      "cameraPositionThree": [
+        -11.252787,
+        7.751796,
+        5.802872
+      ],
+      "cameraPositionBlender": [
+        -11.252787,
+        -5.802872,
+        7.751796
+      ],
+      "targetBlender": [
+        -18.5,
+        9.2,
+        2.4
+      ]
+    },
+    "corridor_hero": {
+      "target": [
+        -19.2,
+        2.2,
+        8.8
+      ],
+      "theta": 2.72,
+      "phi": 1.24,
+      "radius": 16.5,
+      "fov": 40,
+      "cameraPositionThree": [
+        -12.814034,
+        7.559139,
+        -5.438998
+      ],
+      "cameraPositionBlender": [
+        -12.814034,
+        5.438998,
+        7.559139
+      ],
+      "targetBlender": [
+        -19.2,
+        -8.8,
+        2.2
+      ]
+    },
+    "fronts_all": {
+      "target": [
+        0,
+        4.4,
+        12.6
+      ],
+      "theta": 3.14,
+      "phi": 1.3,
+      "radius": 66,
+      "fov": 40,
+      "cameraPositionThree": [
+        0.101285,
+        22.054923,
+        -50.99476
+      ],
+      "cameraPositionBlender": [
+        0.101285,
+        50.99476,
+        22.054923
+      ],
+      "targetBlender": [
+        0,
+        -12.6,
+        4.4
+      ]
+    },
+    "fronts_west": {
+      "target": [
+        -30,
+        3.8,
+        12.6
+      ],
+      "theta": 2.8956,
+      "phi": 1.2966,
+      "radius": 24.741,
+      "fov": 40,
+      "cameraPositionThree": [
+        -24.200163,
+        10.499204,
+        -10.499776
+      ],
+      "cameraPositionBlender": [
+        -24.200163,
+        10.499776,
+        10.499204
+      ],
+      "targetBlender": [
+        -30,
+        -12.6,
+        3.8
+      ]
+    },
+    "fronts_east": {
+      "target": [
+        30,
+        4,
+        12.6
+      ],
+      "theta": -2.96,
+      "phi": 1.34,
+      "radius": 33,
+      "fov": 40,
+      "cameraPositionThree": [
+        24.198347,
+        11.548843,
+        -18.996769
+      ],
+      "cameraPositionBlender": [
+        24.198347,
+        18.996769,
+        11.548843
+      ],
+      "targetBlender": [
+        30,
+        -12.6,
+        4
+      ]
+    },
+    "alleys_west": {
+      "target": [
+        -30,
+        3.6,
+        15.6
+      ],
+      "theta": 2.75,
+      "phi": 1.28,
+      "radius": 14.5,
+      "fov": 40,
+      "cameraPositionThree": [
+        -24.698259,
+        7.757371,
+        2.760303
+      ],
+      "cameraPositionBlender": [
+        -24.698259,
+        -2.760303,
+        7.757371
+      ],
+      "targetBlender": [
+        -30,
+        -15.6,
+        3.6
+      ]
+    },
+    "alleys_east": {
+      "target": [
+        29.9,
+        3.6,
+        15.6
+      ],
+      "theta": -2.75,
+      "phi": 1.28,
+      "radius": 14.5,
+      "fov": 40,
+      "cameraPositionThree": [
+        24.598259,
+        7.757371,
+        2.760303
+      ],
+      "cameraPositionBlender": [
+        24.598259,
+        -2.760303,
+        7.757371
+      ],
+      "targetBlender": [
+        29.9,
+        -15.6,
+        3.6
+      ]
+    },
+    "corners_both": {
+      "target": [
+        0,
+        2.4,
+        17.6
+      ],
+      "theta": 0,
+      "phi": 1.18,
+      "radius": 22.5,
+      "fov": 40,
+      "cameraPositionThree": [
+        0,
+        10.970809,
+        38.403635
+      ],
+      "cameraPositionBlender": [
+        0,
+        -38.403635,
+        10.970809
+      ],
+      "targetBlender": [
+        0,
+        -17.6,
+        2.4
+      ]
+    },
+    "corner_west_bike": {
+      "target": [
+        -8.2,
+        1.9,
+        17.2
+      ],
+      "theta": 1.12,
+      "phi": 1.24,
+      "radius": 10.6,
+      "fov": 40,
+      "cameraPositionThree": [
+        0.823786,
+        5.342841,
+        21.567852
+      ],
+      "cameraPositionBlender": [
+        0.823786,
+        -21.567852,
+        5.342841
+      ],
+      "targetBlender": [
+        -8.2,
+        -17.2,
+        1.9
+      ]
+    },
+    "corner_east_bike": {
+      "target": [
+        8,
+        2.6,
+        17.4
+      ],
+      "theta": -1.12,
+      "phi": 1.22,
+      "radius": 11.4,
+      "fov": 40,
+      "cameraPositionThree": [
+        -1.636235,
+        6.517562,
+        22.0643
+      ],
+      "cameraPositionBlender": [
+        -1.636235,
+        -22.0643,
+        6.517562
+      ],
+      "targetBlender": [
+        8,
+        -17.4,
+        2.6
+      ]
+    },
+    "roofs_all": {
+      "target": [
+        0,
+        10.5,
+        17.5
+      ],
+      "theta": 3.14,
+      "phi": 0.96,
+      "radius": 74,
+      "fov": 40,
+      "cameraPositionThree": [
+        0.096547,
+        52.940479,
+        -43.120099
+      ],
+      "cameraPositionBlender": [
+        0.096547,
+        43.120099,
+        52.940479
+      ],
+      "targetBlender": [
+        0,
+        -17.5,
+        10.5
+      ]
+    },
+    "roofs_w": {
+      "target": [
+        -30,
+        10.5,
+        17.5
+      ],
+      "theta": 2.72,
+      "phi": 0.96,
+      "radius": 34,
+      "fov": 40,
+      "cameraPositionThree": [
+        -18.602357,
+        29.99968,
+        -7.913702
+      ],
+      "cameraPositionBlender": [
+        -18.602357,
+        7.913702,
+        29.99968
+      ],
+      "targetBlender": [
+        -30,
+        -17.5,
+        10.5
+      ]
+    },
+    "rear_poles": {
+      "target": [
+        -18.5,
+        4.8,
+        25
+      ],
+      "theta": 0.48,
+      "phi": 1.32,
+      "radius": 22,
+      "fov": 40,
+      "cameraPositionThree": [
+        -8.658686,
+        10.25986,
+        43.903398
+      ],
+      "cameraPositionBlender": [
+        -8.658686,
+        -43.903398,
+        10.25986
+      ],
+      "targetBlender": [
+        -18.5,
+        -25,
+        4.8
+      ]
+    },
+    "rear_all": {
+      "target": [
+        0,
+        3.8,
+        23
+      ],
+      "theta": 0,
+      "phi": 1.24,
+      "radius": 64,
+      "fov": 40,
+      "cameraPositionThree": [
+        0,
+        24.586962,
+        83.530176
+      ],
+      "cameraPositionBlender": [
+        0,
+        -83.530176,
+        24.586962
+      ],
+      "targetBlender": [
+        0,
+        -23,
+        3.8
+      ]
+    },
+    "rear_upper": {
+      "target": [
+        -44,
+        5.2,
+        23.2
+      ],
+      "theta": 0.18,
+      "phi": 1.32,
+      "radius": 13.5,
+      "fov": 40,
+      "cameraPositionThree": [
+        -41.658713,
+        8.550369,
+        36.066367
+      ],
+      "cameraPositionBlender": [
+        -41.658713,
+        -36.066367,
+        8.550369
+      ],
+      "targetBlender": [
+        -44,
+        -23.2,
+        5.2
+      ]
+    },
+    "rear_west": {
+      "target": [
+        -30,
+        3.4,
+        23
+      ],
+      "theta": 0.18,
+      "phi": 1.26,
+      "radius": 32,
+      "fov": 40,
+      "cameraPositionThree": [
+        -24.545526,
+        13.186141,
+        52.974658
+      ],
+      "cameraPositionBlender": [
+        -24.545526,
+        -52.974658,
+        13.186141
+      ],
+      "targetBlender": [
+        -30,
+        -23,
+        3.4
+      ]
+    },
+    "rear_east": {
+      "target": [
+        30,
+        3.6,
+        23
+      ],
+      "theta": -0.18,
+      "phi": 1.26,
+      "radius": 32,
+      "fov": 40,
+      "cameraPositionThree": [
+        24.545526,
+        13.386141,
+        52.974658
+      ],
+      "cameraPositionBlender": [
+        24.545526,
+        -52.974658,
+        13.386141
+      ],
+      "targetBlender": [
+        30,
+        -23,
+        3.6
+      ]
+    },
+    "rear_shutter": {
+      "target": [
+        -46,
+        1.8,
+        23.2
+      ],
+      "theta": 0.22,
+      "phi": 1.32,
+      "radius": 8.8,
+      "fov": 40,
+      "cameraPositionThree": [
+        -44.139659,
+        3.983944,
+        31.519226
+      ],
+      "cameraPositionBlender": [
+        -44.139659,
+        -31.519226,
+        3.983944
+      ],
+      "targetBlender": [
+        -46,
+        -23.2,
+        1.8
+      ]
+    },
+    "rear_kitchen": {
+      "target": [
+        24.8,
+        2.2,
+        22.8
+      ],
+      "theta": -0.18,
+      "phi": 1.3,
+      "radius": 9.2,
+      "fov": 40,
+      "cameraPositionThree": [
+        23.21295,
+        4.660989,
+        31.521514
+      ],
+      "cameraPositionBlender": [
+        23.21295,
+        -31.521514,
+        4.660989
+      ],
+      "targetBlender": [
+        24.8,
+        -22.8,
+        2.2
+      ]
+    },
+    "rear_ladder": {
+      "target": [
+        14.2,
+        4.2,
+        23.5
+      ],
+      "theta": -0.24,
+      "phi": 1.26,
+      "radius": 13.5,
+      "fov": 40,
+      "cameraPositionThree": [
+        11.144756,
+        8.328528,
+        35.98482
+      ],
+      "cameraPositionBlender": [
+        11.144756,
+        -35.98482,
+        8.328528
+      ],
+      "targetBlender": [
+        14.2,
+        -23.5,
+        4.2
+      ]
+    },
+    "vending": {
+      "target": [
+        8.8,
+        1.15,
+        15.3
+      ],
+      "theta": -2.2176,
+      "phi": 1.4637,
+      "radius": 3.088,
+      "fov": 40,
+      "cameraPositionThree": [
+        6.349851,
+        1.480082,
+        13.449713
+      ],
+      "cameraPositionBlender": [
+        6.349851,
+        -13.449713,
+        1.480082
+      ],
+      "targetBlender": [
+        8.8,
+        -15.3,
+        1.15
+      ]
+    },
+    "cabinet": {
+      "target": [
+        8.75,
+        0.92,
+        21.65
+      ],
+      "theta": -1.15,
+      "phi": 1.3,
+      "radius": 3.1,
+      "fov": 40,
+      "cameraPositionThree": [
+        6.023546,
+        1.749246,
+        22.870164
+      ],
+      "cameraPositionBlender": [
+        6.023546,
+        -22.870164,
+        1.749246
+      ],
+      "targetBlender": [
+        8.75,
+        -21.65,
+        0.92
+      ]
+    },
+    "plants": {
+      "target": [
+        8.4,
+        0.95,
+        12.6
+      ],
+      "theta": -0.92,
+      "phi": 1.18,
+      "radius": 5.2,
+      "fov": 40,
+      "cameraPositionThree": [
+        4.574786,
+        2.930809,
+        15.512754
+      ],
+      "cameraPositionBlender": [
+        4.574786,
+        -15.512754,
+        2.930809
+      ],
+      "targetBlender": [
+        8.4,
+        -12.6,
+        0.95
+      ]
+    },
+    "plants_w": {
+      "target": [
+        -8.7,
+        1,
+        12.6
+      ],
+      "theta": 0.92,
+      "phi": 1.18,
+      "radius": 5.4,
+      "fov": 40,
+      "cameraPositionThree": [
+        -4.727663,
+        3.056994,
+        15.624783
+      ],
+      "cameraPositionBlender": [
+        -4.727663,
+        -15.624783,
+        3.056994
+      ],
+      "targetBlender": [
+        -8.7,
+        -12.6,
+        1
+      ]
+    },
+    "door_jp": {
+      "target": [
+        25.6,
+        1.8,
+        12.2
+      ],
+      "theta": 2.92,
+      "phi": 1.38,
+      "radius": 5.2,
+      "fov": 40,
+      "cameraPositionThree": [
+        26.722136,
+        2.786132,
+        7.219201
+      ],
+      "cameraPositionBlender": [
+        26.722136,
+        -7.219201,
+        2.786132
+      ],
+      "targetBlender": [
+        25.6,
+        -12.2,
+        1.8
+      ]
+    },
+    "door_cafe": {
+      "target": [
+        -35.2,
+        1.8,
+        12.2
+      ],
+      "theta": 2.9016,
+      "phi": 1.38,
+      "radius": 7.6,
+      "fov": 40,
+      "cameraPositionThree": [
+        -33.426296,
+        3.24127,
+        4.951779
+      ],
+      "cameraPositionBlender": [
+        -33.426296,
+        -4.951779,
+        3.24127
+      ],
+      "targetBlender": [
+        -35.2,
+        -12.2,
+        1.8
+      ]
+    },
+    "corner": {
+      "target": [
+        8.5,
+        5,
+        17
+      ],
+      "theta": -0.98,
+      "phi": 1.24,
+      "radius": 18,
+      "fov": 40,
+      "cameraPositionThree": [
+        -5.63848,
+        10.846333,
+        26.482814
+      ],
+      "cameraPositionBlender": [
+        -5.63848,
+        -26.482814,
+        10.846333
+      ],
+      "targetBlender": [
+        8.5,
+        -17,
+        5
+      ]
+    },
+    "endwall": {
+      "target": [
+        -51.5,
+        6.2,
+        17.8
+      ],
+      "theta": -1.45,
+      "phi": 1.28,
+      "radius": 19,
+      "fov": 40,
+      "cameraPositionThree": [
+        -69.569661,
+        11.647589,
+        19.993428
+      ],
+      "cameraPositionBlender": [
+        -69.569661,
+        -19.993428,
+        11.647589
+      ],
+      "targetBlender": [
+        -51.5,
+        -17.8,
+        6.2
+      ]
+    },
+    "roofs_e": {
+      "target": [
+        30,
+        10.5,
+        17.5
+      ],
+      "theta": -2.72,
+      "phi": 0.96,
+      "radius": 34,
+      "fov": 40,
+      "cameraPositionThree": [
+        18.602357,
+        29.99968,
+        -7.913702
+      ],
+      "cameraPositionBlender": [
+        18.602357,
+        7.913702,
+        29.99968
+      ],
+      "targetBlender": [
+        30,
+        -17.5,
+        10.5
+      ]
+    },
+    "viaduct": {
+      "target": [
+        0,
+        4.3,
+        -22
+      ],
+      "theta": 0.4434,
+      "phi": 1.6474,
+      "radius": 22.207,
+      "fov": 40,
+      "cameraPositionThree": [
+        9.499754,
+        2.600282,
+        -1.999935
+      ],
+      "cameraPositionBlender": [
+        9.499754,
+        1.999935,
+        2.600282
+      ],
+      "targetBlender": [
+        0,
+        22,
+        4.3
+      ]
+    }
+  }
+}
